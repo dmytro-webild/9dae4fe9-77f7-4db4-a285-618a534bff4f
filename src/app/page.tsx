@@ -82,7 +82,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/solar-panel-plant-manager-checking-progress-done-by-programmer-close-up_482257-117879.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/solar-panel-plant-manager-checking-progress-done-by-programmer-close-up_482257-117879.jpg?_wi=1"
       imageAlt="Industrial machinery, solar installations, and engineers working on automation systems"
       mediaAnimation="slide-up"
     />
@@ -136,7 +136,7 @@ export default function LandingPage() {
               imageAlt: "Industrial laundry machines",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/solar-panel-plant-manager-checking-progress-done-by-programmer-close-up_482257-117879.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/solar-panel-plant-manager-checking-progress-done-by-programmer-close-up_482257-117879.jpg?_wi=2",
           imageAlt: "automated bakery equipment stainless steel",
         },
         {
@@ -179,7 +179,7 @@ export default function LandingPage() {
           icon: Code,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg?_wi=1",
               imageAlt: "IoT devices and automation",
             },
             {
@@ -187,7 +187,7 @@ export default function LandingPage() {
               imageAlt: "Smart technology network",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-salt-salt-farm-ready-harvest-thailand_335224-1051.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-salt-salt-farm-ready-harvest-thailand_335224-1051.jpg?_wi=1",
           imageAlt: "automated bakery equipment stainless steel",
         },
         {
@@ -204,7 +204,7 @@ export default function LandingPage() {
               imageAlt: "Electrical components",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg?_wi=1",
           imageAlt: "automated bakery equipment stainless steel",
         },
         {
@@ -213,7 +213,7 @@ export default function LandingPage() {
           icon: Network,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg?_wi=1",
               imageAlt: "ICT innovation network",
             },
             {
@@ -221,7 +221,7 @@ export default function LandingPage() {
               imageAlt: "Digital innovation abstract",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg?_wi=1",
           imageAlt: "automated bakery equipment stainless steel",
         },
       ]}
@@ -241,35 +241,35 @@ export default function LandingPage() {
           id: "p1",
           name: "Automated Production Line for Agro-Processing",
           price: "View Case Study",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg?_wi=2",
           imageAlt: "Automated factory production line",
         },
         {
           id: "p2",
           name: "Commercial Solar Power Integration",
           price: "View Case Study",
-          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-salt-salt-farm-ready-harvest-thailand_335224-1051.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/aerial-view-salt-salt-farm-ready-harvest-thailand_335224-1051.jpg?_wi=2",
           imageAlt: "Commercial building with rooftop solar panels",
         },
         {
           id: "p3",
           name: "Smart Building Management System",
           price: "View Case Study",
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg?_wi=2",
           imageAlt: "Integrated smart technology in a corporate building",
         },
         {
           id: "p4",
           name: "Enterprise Data Center Infrastructure",
           price: "View Case Study",
-          imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg?_wi=2",
           imageAlt: "Server room in a data center",
         },
         {
           id: "p5",
           name: "Heavy Industrial Machinery Installation",
           price: "View Case Study",
-          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg?_wi=2",
           imageAlt: "Newly installed heavy industrial machinery",
         },
         {
