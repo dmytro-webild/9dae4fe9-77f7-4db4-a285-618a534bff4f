@@ -161,17 +161,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",          name: "Automated Production Line for Agro-Processing",          price: "View Case Study",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg?_wi=2",          imageAlt: "Automated factory production line"},
+          id: "p1",          name: "Automated Production Line for Agro-Processing",          price: "Our Work",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-manager-supervising-admin-integrating-ai-automation-data-center_482257-123359.jpg?_wi=2",          imageAlt: "Automated factory production line"},
         {
-          id: "p2",          name: "Commercial Solar Power Integration",          price: "View Case Study",          imageSrc: "https://storage.googleapis.com/webild/users/user_3EoTUA8pvpnSM1lhAKDSAQpJ6dt/uploaded-1784835842970-y236oq77.jpg",          imageAlt: "Commercial building with rooftop solar panels"},
+          id: "p2",          name: "Commercial Solar Power Integration",          price: "Our Work",          imageSrc: "https://storage.googleapis.com/webild/users/user_3EoTUA8pvpnSM1lhAKDSAQpJ6dt/uploaded-1784835842970-y236oq77.jpg",          imageAlt: "Commercial building with rooftop solar panels"},
         {
-          id: "p3",          name: "Smart Building Management System",          price: "View Case Study",          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg",          imageAlt: "Integrated smart technology in a corporate building"},
+          id: "p3",          name: "Smart Building Management System",          price: "Our Work",          imageSrc: "http://img.b2bpic.net/free-photo/modern-equipped-computer-lab_23-2149241200.jpg",          imageAlt: "Integrated smart technology in a corporate building"},
         {
-          id: "p4",          name: "Enterprise Data Center Infrastructure",          price: "View Case Study",          imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg?_wi=2",          imageAlt: "Server room in a data center"},
+          id: "p4",          name: "Enterprise Data Center Infrastructure",          price: "Our Work",          imageSrc: "http://img.b2bpic.net/free-photo/server-hub-expert-using-ai-programming-language-chroma-key-computer_482257-125831.jpg?_wi=2",          imageAlt: "Server room in a data center"},
         {
-          id: "p5",          name: "Heavy Industrial Machinery Installation",          price: "View Case Study",          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg",          imageAlt: "Newly installed heavy industrial machinery"},
+          id: "p5",          name: "Heavy Industrial Machinery Installation",          price: "Our Work",          imageSrc: "http://img.b2bpic.net/free-photo/production-electronic-components-high-tech-factory_1385-3201.jpg",          imageAlt: "Newly installed heavy industrial machinery"},
         {
-          id: "p6",          name: "Luxury Hotel Commercial Kitchen Setup",          price: "View Case Study",          imageSrc: "http://img.b2bpic.net/free-photo/chef-working-together-professional-kitchen_23-2149727986.jpg",          imageAlt: "High-end commercial kitchen in a luxury hotel"},
+          id: "p6",          name: "Luxury Hotel Commercial Kitchen Setup",          price: "Our Work",          imageSrc: "http://img.b2bpic.net/free-photo/chef-working-together-professional-kitchen_23-2149727986.jpg",          imageAlt: "High-end commercial kitchen in a luxury hotel"},
       ]}
       title="Impactful Projects, Proven Results"
       description="Showcasing our success in delivering complex engineering and technology projects across various sectors, demonstrating our commitment to excellence."
